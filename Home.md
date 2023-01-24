@@ -2,7 +2,7 @@
 
 ### Getting Started
 
-First download the repository [avr-toolchain](https://gitlab.com/santipreviotto/avr-toolchain.git) and then go to the repository directory.
+First download the repository [avr_toolchain](https://github.com/santipreviotto/avr_toolchain.git) and then go to the repository directory.
 
 Then you need to give privileged permissions to the serial port. It is done with the following commands:
 
